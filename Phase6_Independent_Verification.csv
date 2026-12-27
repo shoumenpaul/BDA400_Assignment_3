@@ -1,8 +1,0 @@
-"Requirement","Passed","Status"
-"Lower fence",TRUE,"PASS"
-"Upper fence",TRUE,"PASS"
-"Outlier values",TRUE,"PASS"
-"Cleaned observations",TRUE,"PASS"
-"Outlier count",TRUE,"PASS"
-"Retained observation count",TRUE,"PASS"
-"Record reconciliation",TRUE,"PASS"
